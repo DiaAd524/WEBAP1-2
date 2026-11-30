@@ -1,1 +1,2 @@
-TODO: What happens if the file does not exist?
+What happens if the file does not exist? 
+it searches for the file and gives us the error 404 Not found
