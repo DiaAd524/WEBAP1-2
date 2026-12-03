@@ -10,6 +10,11 @@
         {
             // TODO: when a letter is clicked, load the entries of the corresponding page
             //       (a.html, b.html, ...) into #dictionary
+            $("a").click(function(e){
+                e.preventDefault();
+                var letter = $(this).text().toLowerCase();
+                $("#dictionary").load(letter+".html");
+            });
         });
     </script>
 </head>

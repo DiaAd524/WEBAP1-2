@@ -9,6 +9,11 @@
         $(document).ready(function()
         {
             // TODO: load only the corresponding div of content.html into #output
+            $("a").click(function(e){
+                e.preventDefault();
+                var id = $(this).attr("id");
+                $("#output").load("content.html #"+id);
+            });
         });
     </script>
 </head>
